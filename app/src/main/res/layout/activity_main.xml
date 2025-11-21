@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/gridLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:columnCount="2"
+    android:useDefaultMargins="true"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- Row 0: Enter Amount (ocupa ambas columnas) -->
+    <EditText
+        android:id="@+id/amountEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_row="0"
+        android:layout_column="0"
+        android:layout_columnSpan="2"
+        android:layout_gravity="fill_horizontal"
+        android:background="@color/light_blue"
+        android:elevation="4dp"
+        android:gravity="center"
+        android:padding="12dp"
+        android:hint="Enter Amount"
+        android:inputType="numberDecimal"
+        android:textSize="24sp" />
+
+    <!-- Row 1: Tip Percentage and SeekBar -->
+
+    <TextView
+        android:id="@+id/percentTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_row="1"
+        android:layout_column="0"
+        android:gravity="center_vertical|start"
+        android:text="15%"
+        android:textSize="18sp" />
+
+    <SeekBar
+        android:id="@+id/percentSeekBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_row="1"
+        android:layout_column="1"
+        android:layout_columnWeight="1"
+        android:layout_gravity="fill_horizontal"
+        android:max="30"
+        android:progress="15" />
+
+    <!-- Row 2: Tip Label and Value -->
+    <TextView
+        android:id="@+id/tipLabelTextView"
+        android:layout_row="2"
+        android:layout_column="0"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical|start"
+        android:text="Tip"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tipTextView"
+        android:layout_row="2"
+        android:layout_column="1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_gravity="fill_horizontal"
+        android:background="@color/light_orange"
+        android:elevation="4dp"
+        android:gravity="center_vertical|end"
+        android:padding="8dp"
+        android:text="$0.00"
+        android:textSize="18sp" />
+
+    <!-- Row 3: Total Label and Value -->
+    <TextView
+        android:id="@+id/totalLabelTextView"
+        android:layout_row="3"
+        android:layout_column="0"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical|start"
+        android:text="Total"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/totalTextView"
+        android:layout_row="3"
+        android:layout_column="1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:layout_gravity="fill_horizontal"
+        android:background="@color/light_orange"
+        android:elevation="4dp"
+        android:gravity="center_vertical|end"
+        android:padding="8dp"
+        android:text="$0.00"
+        android:textSize="18sp" />
+
+</GridLayout>
